@@ -5,7 +5,7 @@ class Config:
     OPENAI_API_KEY: str = "your-api-key"
     GEMINI_API_KEY: str = "your-api-key"
     MOONSHOT_API_KEY: str = "syour-api-key"
-    ZHIPUAI_API_KEY: str = "your-api-key"
+    ZHIPUAI_API_KEY: str = "8f05f2684f9e4de0a783a0dc26a630ad.FzDMD0u6o6kQx2Uo"
     TAVILY_API_KEY: str = "your-api-key"
     USE_MOCK: bool = False
     LLM_PROVIDER: str = "zhipuai"
